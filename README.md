@@ -8,6 +8,7 @@
 
 轻量级 AI 生图工作台：前端配置自定义 API URL / Key，可用 Cloudflare Worker 或自托管 Node 后端代理请求，支持文生图、图生图、多图生成、多任务队列、超时、比例、分辨率档位、放大预览、本地历史、PiXhost 图床上传和友好错误提示。
 
+![](https://img2.pixhost.to/images/7696/722920187_1.png)
 ## 功能
 
 - API URL / API Key 保存在浏览器本地，不保存在 Worker / Node 持久化数据中。
